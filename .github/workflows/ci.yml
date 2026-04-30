@@ -12,7 +12,7 @@
         runs-on: ubuntu-latest
         steps:
           - name: Code Checkout
-            uses: actions/checkout@v4
+            uses: actions/checkout@v6
 
           - name : Zscaler IAC Scan
             uses : ZscalerCWP/Zscaler-IaC-Action@v1.5.1
